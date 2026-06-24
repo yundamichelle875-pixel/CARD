@@ -1,90 +1,213 @@
+/* =========================
+   FONDO DE LA PÁGINA
+========================= */
 
 body {
     font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-    background-color: #ffb6c1; 
+
+    background-image: url("assets/img/fondo.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100vh;
+
+    min-height: 100vh;
     margin: 0;
 }
 
+/* =========================
+   CARD PRINCIPAL
+========================= */
 
 .card {
-    width: 350px;
-    background-color: #fff8dc;
-    border-radius: 10px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 400px;
+
+    background: rgba(255, 218, 230, 0.95);
+
+    backdrop-filter: blur(8px);
+
+    border-radius: 25px;
+
     overflow: hidden;
-    transition: transform 0.3s ease-in-out;
+
+    border: 2px solid rgba(255, 255, 255, 0.6);
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+
+    transition: 0.4s;
 }
 
 .card:hover {
-    transform: translateY(-10px);
+    transform: translateY(-8px);
 }
 
+/* =========================
+   IMAGEN
+========================= */
 
 .card_image {
-    width: 85%;
-    height: auto;
+    width: 180px;
+
     display: block;
+
+    margin: 20px auto 10px;
+
+    border-radius: 15px;
+
+    border: 3px solid #ffd700;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+
+    transition: 0.3s;
 }
 
+.card_image:hover {
+    transform: scale(1.05);
+}
+
+/* =========================
+   CONTENIDO
+========================= */
 
 .card_content {
     padding: 20px;
 }
 
 .card_content_title {
-    margin: 0 0 10px 0;
-    font-size: 1.5em;
-    color: #8a2be2;
     text-align: center;
+    color: #8a2be2;
+    font-size: 2rem;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #b14ed4;
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-weight: normal;
 }
 
 .card_content_description {
-    font-size: 1em;
-    color: #5c3a72;
-    line-height: 1.4;
-    margin: 0 0 15px 0;
+    color: #5a4a5a;
+    line-height: 1.7;
     text-align: justify;
 }
 
+/* =========================
+   FRASE DESTACADA
+========================= */
+
+.quote {
+    background-color: #fff0f7;
+
+    border-left: 5px solid #c77dff;
+
+    padding: 12px;
+
+    border-radius: 10px;
+
+    margin-top: 15px;
+
+    text-align: center;
+
+    color: #7a3eb1;
+
+    font-style: italic;
+}
+
+/* =========================
+   CUALIDADES
+========================= */
+
+.qualities {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 10px;
+
+    margin-top: 15px;
+}
+
+.quality {
+    background-color: #ffe8f3;
+
+    padding: 10px;
+
+    border-radius: 12px;
+
+    text-align: center;
+
+    font-weight: bold;
+
+    color: #7a3eb1;
+
+    transition: 0.3s;
+}
+
+.quality:hover {
+    transform: scale(1.05);
+}
+
+/* =========================
+   BOTONES
+========================= */
 
 .card_actions {
-    padding: 0 20px 20px;
     display: flex;
-    justify-content: center;
     gap: 10px;
+    padding: 20px;
 }
 
 .card_button {
-    flex-grow: 1;
-    padding: 10px;
-    border: none;
-    border-radius: 15px;
-    cursor: pointer;
-    font-size: 1em;
-    transition: background-color 0.3s ease;
+    flex: 1;
+
+    text-decoration: none;
+
+    text-align: center;
+
+    padding: 12px;
+
+    border-radius: 20px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
 }
 
+/* Botón Historia */
 
 .card_button--primary {
-    background-color: #c77dff;
+    background: linear-gradient(
+        45deg,
+        #c77dff,
+        #8a2be2
+    );
+
     color: white;
 }
 
 .card_button--primary:hover {
-    background-color: #a855f7;
+    transform: scale(1.05);
 }
 
+/* Botón Cualidades */
 
 .card_button--secondary {
-    background-color: #ffd700;
+    background: linear-gradient(
+        45deg,
+        #ffd700,
+        #ffb700
+    );
+
     color: #5c3a72;
 }
 
 .card_button--secondary:hover {
-    background-color: #ffcc00;
+    transform: scale(1.05);
 }
-
